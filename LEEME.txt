@@ -1,0 +1,17 @@
+1) BASE DE DATOS (una sola persona, gratis)
+   console.firebase.google.com > crear proyecto > Realtime Database > Crear.
+   En "Reglas" pega y publica:
+   {"rules":{"top":{".read":true,".write":true}}}
+   Copia la URL de la base (https://....firebaseio.com o ....firebasedatabase.app).
+
+2) COMPILAR
+   Sube esta carpeta a GitHub (incluida .github/workflows/build.yml),
+   pestaña Actions, descarga "toprank-mod" (toprank-2.0.0.jar).
+
+3) INSTALAR (cada jugador)
+   Fabric Loader + Fabric API 1.21.8, el jar en "mods". Abre el juego una vez
+   y edita config/toprank.json:
+   {"url":"URL_DE_TU_BASE","isla":"nombre-de-la-isla"}
+   Todos usan la misma url y el mismo nombre de isla. Reinicia el juego.
+
+TECLAS: J minería, K pesca, M mobs.
